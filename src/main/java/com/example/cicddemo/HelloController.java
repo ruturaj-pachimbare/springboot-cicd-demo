@@ -10,7 +10,7 @@ public class HelloController {
     @GetMapping("/")
     public Map<String, String> home() {
         return Map.of(
-            "message", "Hello from Spring Boot!",
+                "message", "Hello from my first Git feature branch!",
             "purpose", "Learning CI/CD with GitHub Actions, Docker, ECR and EKS"
         );
     }
