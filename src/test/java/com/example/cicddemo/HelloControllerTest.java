@@ -21,7 +21,7 @@ class HelloControllerTest {
     void homeEndpointReturnsMessage() throws Exception {
         mockMvc.perform(get("/"))
             .andExpect(status().isOk())
-            .andExpect(jsonPath("$.message").value("Hello from Spring Boot!"));
+            .andExpect(jsonPath("$.message").value("Hello CI Pipeline!"));
     }
 
     @Test
